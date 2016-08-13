@@ -1,0 +1,1 @@
+Virus Simulator is owned by MrCodeInc.
