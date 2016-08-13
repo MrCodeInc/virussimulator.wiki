@@ -1,1 +1,1 @@
-Virus Simulator is owned by MrCodeInc.
+[Virus Simulator](https://mrcodeinc.github.io/virussimulator/) is owned by [MrCodeInc](https://github.com/MrCodeInc/) on [github.](https://github.com/)
